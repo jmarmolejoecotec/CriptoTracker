@@ -13,7 +13,7 @@ Aplicación móvil desarrollada en Flutter para consultar cotizaciones de cripto
 | **Asignatura** | Programación para Dispositivos Móviles (Programación IV) |
 | **Docente** | Gregorio Cruz |
 | **Institución** | Universidad Ecotec |
-| **Colaboradores** | *(Agregar nombres y usuarios de GitHub de los 2 compañeros del equipo)* |
+| **Colaborador** | Luis Andrés García Mendoza |
 
 ---
 
@@ -135,18 +135,15 @@ GoRoute(
 
 | PR | Autor | Tipo de mejora | Descripción | Estado |
 | --- | --- | --- | --- | --- |
-| *(Pendiente)* | *(Compañero 1)* | Funcional | *(Por completar tras revisión y merge)* | Pendiente |
-| *(Pendiente)* | *(Compañero 2)* | Calidad | *(Por completar tras revisión y merge)* | Pendiente |
+| *(Pendiente)* | Luis Andrés García Mendoza | Funcional / Calidad | *(Por completar tras revisión y merge)* | Pendiente |
 
 ---
 
 ## Uso de IA
 
-> Completar este resumen conforme a la declaración firmada incluida al final del informe PDF de evidencias.
-
-* **¿Se utilizó IA como apoyo?** *(Sí / No)*
-* **Herramienta(s):** *(Indicar herramienta y versión)*
-* **Alcance:** *(Indicar en qué apartados se utilizó y qué fue revisado, adaptado o corregido por el estudiante)*
+* **¿Se utilizó IA como apoyo?** Sí
+* **Herramienta(s):** Codex
+* **Alcance:** Apoyo en la consulta de documentación, estructura de modelos `fromJson`/`toJson`, manejo de errores HTTP y pruebas automatizadas.
 
 ---
 
