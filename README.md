@@ -159,4 +159,4 @@ GoRoute(
 ## Enlaces de entrega
 
 * **Repositorio:** https://github.com/jmarmolejoecotec/CriptoTracker
-* **APK (GitHub Releases) / Video demo:** *(Agregar enlace una vez publicado el Release o video)*
+* **APK (GitHub Releases):** https://github.com/jmarmolejoecotec/CriptoTracker/releases/tag/v1.0.0
