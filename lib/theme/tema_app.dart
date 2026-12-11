@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class TemaApp {
   static const Color colorPrimario = Color(0xFF00B894);
