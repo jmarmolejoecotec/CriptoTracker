@@ -141,9 +141,18 @@ GoRoute(
 
 ## Uso de IA
 
-* **¿Se utilizó IA como apoyo?** Sí
-* **Herramienta(s):** Codex
-* **Alcance:** Apoyo en la consulta de documentación, estructura de modelos `fromJson`/`toJson`, manejo de errores HTTP y pruebas automatizadas.
+| Campo | Respuesta del estudiante |
+| --- | --- |
+| **Nombre del estudiante** | Jonathan Marmolejo |
+| **¿Usó IA en esta actividad?** | Sí |
+| **Herramienta(s) y versión** | Codex |
+| **Partes del trabajo en que la usó** | Código / Investigación / README |
+| **Para qué la usó** | Consulta de documentación de Flutter y `go_router`, estructura de modelos `fromJson`/`toJson`, manejo de errores HTTP con CoinGecko API, diseño de pruebas unitarias/widget y apoyo para resolver problemas de compilación del SDK/NDK de Android. |
+| **2 o 3 instrucciones (prompts) principales que escribió** | 1. *"¿Cómo estructurar los modelos `Criptomoneda`, `DetalleCriptomoneda` y `AlertaPrecio` con `fromJson`, `toJson` y null safety en Dart para la API pública de CoinGecko?"*<br>2. *"¿Cómo configurar navegación declarativa en Flutter con `go_router` usando `StatefulShellRoute.indexedStack` y la ruta `/detalle/:id`?"*<br>3. *"¿Cómo manejar errores de red y límites de peticiones (código 429) al consumir CoinGecko con el paquete `http` y mostrar un botón de reintento?"* |
+| **Qué modificó, corrigió o descartó de lo que generó la IA** | Se ajustó `PantallaDetalle` extrayendo `EncabezadoDetalle` para mantener todas las pantallas por debajo de 250 líneas; se migraron las importaciones a `package:material_ui/material_ui.dart` para dejar `flutter analyze` en 0 advertencias; se corrigió el selector en `widget_test.dart` para `IndexedStack` y se verificó todo en dispositivo físico Android. |
+| **Archivos o commits donde hay código asistido por IA** | `lib/models/criptomoneda.dart`, `lib/models/detalle_criptomoneda.dart`, `lib/models/alerta_precio.dart`, `lib/services/servicio_coingecko.dart`, `lib/services/servicio_almacenamiento.dart`, `lib/router/rutas_app.dart`, `test/modelos_test.dart`, `test/widget_test.dart` (commits `c410e2e` a `6c9440c`). |
+
+> Declaro que la información anterior es verdadera, que entiendo y puedo explicar todo el código y contenido que entrego, y que el trabajo refleja mi propio aprendizaje. Acepto que el docente verifique mi autoría.
 
 ---
 
