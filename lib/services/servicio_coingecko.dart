@@ -174,6 +174,12 @@ class ServicioCoinGecko {
       throw const ExcepcionCoinGecko(
         'Sin conexión a internet. Verifica tu red e intenta nuevamente.',
       );
+    } on http.ClientException {
+      // El paquete http lanza ClientException cuando la conexión se corta a
+      // mitad de la respuesta; su texto incluye la URL y detalles técnicos.
+      throw const ExcepcionCoinGecko(
+        'No se pudo completar la conexión con CoinGecko. Verifica tu red e intenta nuevamente.',
+      );
     } on TimeoutException {
       throw const ExcepcionCoinGecko(
         'La petición tardó demasiado en responder. Reintenta en un momento.',
