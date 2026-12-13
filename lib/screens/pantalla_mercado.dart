@@ -4,6 +4,7 @@ import 'package:go_router/go_router.dart';
 import '../models/criptomoneda.dart';
 import '../services/servicio_almacenamiento.dart';
 import '../services/servicio_coingecko.dart';
+import '../utils/ordenador_mercado.dart';
 import '../widgets/tarjeta_cripto.dart';
 import '../widgets/vista_carga.dart';
 import '../widgets/vista_error.dart';
@@ -29,6 +30,7 @@ class _EstadoPantallaMercado extends State<PantallaMercado> {
   late Future<List<Criptomoneda>> _futuroMonedas;
   String _consulta = '';
   _FiltroTendencia _filtroActual = _FiltroTendencia.todas;
+  OrdenMercado _ordenActual = OrdenMercado.ranking;
 
   ServicioCoinGecko get _api =>
       widget.servicioApi ?? ServicioCoinGecko.instancia;
@@ -58,7 +60,7 @@ class _EstadoPantallaMercado extends State<PantallaMercado> {
 
   List<Criptomoneda> _filtrarMonedas(List<Criptomoneda> monedas) {
     final texto = _consulta.trim().toLowerCase();
-    return monedas.where((moneda) {
+    final filtradas = monedas.where((moneda) {
       final coincideTexto = texto.isEmpty ||
           moneda.nombre.toLowerCase().contains(texto) ||
           moneda.simbolo.toLowerCase().contains(texto);
@@ -71,6 +73,8 @@ class _EstadoPantallaMercado extends State<PantallaMercado> {
 
       return coincideTexto && coincideTendencia;
     }).toList();
+
+    return OrdenadorMercado.ordenar(filtradas, _ordenActual);
   }
 
   @override
@@ -79,6 +83,19 @@ class _EstadoPantallaMercado extends State<PantallaMercado> {
       appBar: AppBar(
         title: const Text('Mercado Cripto'),
         actions: [
+          PopupMenuButton<OrdenMercado>(
+            tooltip: 'Ordenar: ${_ordenActual.etiqueta}',
+            icon: const Icon(Icons.sort_rounded),
+            onSelected: (orden) => setState(() => _ordenActual = orden),
+            itemBuilder: (context) => [
+              for (final orden in OrdenMercado.values)
+                CheckedPopupMenuItem<OrdenMercado>(
+                  value: orden,
+                  checked: orden == _ordenActual,
+                  child: Text(orden.etiqueta),
+                ),
+            ],
+          ),
           IconButton(
             tooltip: 'Actualizar precios',
             onPressed: _recargarMercado,
