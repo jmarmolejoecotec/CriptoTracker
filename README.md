@@ -15,15 +15,6 @@ Aplicación móvil desarrollada en Flutter para consultar cotizaciones de cripto
 | **Institución** | Universidad Ecotec |
 | **Colaborador** | Luis Andrés García Mendoza |
 
----
-
-## Capturas de pantalla
-
-> Reemplaza los enlaces cuando tomes las capturas desde tu emulador o dispositivo físico (`docs/capturas/`).
-
-| Mercado principal | Detalle (`/detalle/:id`) | Favoritas | Alertas de precio |
-| :---: | :---: | :---: | :---: |
-| *(Captura Mercado)* | *(Captura Detalle)* | *(Captura Favoritas)* | *(Captura Alertas)* |
 
 ---
 
